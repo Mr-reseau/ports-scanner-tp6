@@ -1,6 +1,6 @@
 # ports-scanner-tp6
 
-Un petit projet Python pour scanner une plage de ports TCP sur une adresse IP ou un nom d'hôte.
+Un  projet Python pour scanner une plage de ports TCP sur une adresse IP ou un nom d'hôte.
 
 ## Utilisation
 
